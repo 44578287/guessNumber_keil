@@ -1,0 +1,16 @@
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.uvx
+*.scvd
+*.bak
+*.o
+*.d
+*.axf
+*.elf
+*.lst
+*.map
+Objects/
+Listings/
+Debug/
+Release/
